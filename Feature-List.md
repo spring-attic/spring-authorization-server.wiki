@@ -9,8 +9,8 @@
 - JSON Web Token (JWT) [(RFC 7519)](https://tools.ietf.org/html/rfc7519)
 - JSON Web Signature (JWS) [(RFC 7515)](https://tools.ietf.org/html/rfc7515)
 - JSON Web Key (JWK) [(RFC 7517)](https://tools.ietf.org/html/rfc7517)
-- OpenID Connect Core 1.0 [Authorization Code Flow](https://openid.net/specs/openid-connect-core-1_0.html#CodeFlowAuth)
-- OpenID Connect Discovery 1.0 [Provider Configuration Endpoint](https://openid.net/specs/openid-connect-discovery-1_0.html#ProviderMetadata)
+- OpenID Connect Core 1.0 [(Authorization Code Flow)](https://openid.net/specs/openid-connect-core-1_0.html#CodeFlowAuth)
+- OpenID Connect Discovery 1.0 [(Provider Configuration Endpoint)](https://openid.net/specs/openid-connect-discovery-1_0.html#ProviderMetadata)
 
 
 ## Upcoming Features
