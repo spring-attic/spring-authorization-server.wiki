@@ -1,8 +1,8 @@
 ## Completed Features
 
 - OAuth 2.0 Authorization Code Grant [(RFC 6749)](https://tools.ietf.org/html/rfc6749#section-4.1)
+- User Consent for OAuth 2.0 Authorization Code Grant [(RFC 6749)](https://tools.ietf.org/html/rfc6749#section-4.1)
 - Proof Key for Code Exchange by OAuth Public Clients (PKCE) [(RFC 7636)](https://tools.ietf.org/html/rfc7636)
-- User Consent page for OAuth 2.0 Authorization Code Grant [(RFC 6749)](https://tools.ietf.org/html/rfc6749#section-4.1)
 - OAuth 2.0 Refresh Token Grant [(RFC 6749)](https://tools.ietf.org/html/rfc6749#section-6)
 - OAuth 2.0 Client Credentials Grant [(RFC 6749)](https://tools.ietf.org/html/rfc6749#section-4.4)
 - OAuth 2.0 Token Revocation [(RFC 7009)](https://tools.ietf.org/html/rfc7009)
