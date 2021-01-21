@@ -14,3 +14,12 @@
 
 
 ## Upcoming Features
+- OAuth 2.0 Token Introspection [(RFC 7662)](https://tools.ietf.org/html/rfc7662)
+- OAuth 2.0 Authorization Server Metadata [(RFC 8414)](https://tools.ietf.org/html/rfc8414)
+- OAuth 2.0 Token Exchange [(RFC 8693)](https://tools.ietf.org/html/rfc8693)
+- OAuth 2.0 Mutual-TLS Client Authentication and Certificate-Bound Access Tokens [(RFC 8705)](https://tools.ietf.org/html/rfc8705)
+- JSON Web Token (JWT) Profile [(RFC 7523)](https://tools.ietf.org/html/rfc7523)
+- OpenID Connect Core 1.0 [(UserInfo Endpoint)](https://openid.net/specs/openid-connect-core-1_0.html#UserInfo)
+- OpenID Connect Dynamic Client Registration 1.0 [(Client Registration Endpoint)](https://openid.net/specs/openid-connect-registration-1_0.html#ClientRegistration)
+
+
