@@ -1,0 +1,5 @@
+The following links provide additional resources associated with the Spring Authorization Server project.
+
+* https://github.com/spring-projects-experimental/spring-authorization-server/wiki/Feature-List[Feature List]
+* https://github.com/spring-projects-experimental/spring-authorization-server/wiki/OAuth-2.0-Specifications[OAuth 2.0 Specifications]
+* https://spring.io/projects/spring-security[Spring Security Site]
