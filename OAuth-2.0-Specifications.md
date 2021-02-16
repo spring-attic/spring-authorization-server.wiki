@@ -1,6 +1,5 @@
 ## OAuth 2.0
 
-- [The OAuth 2.1 Authorization Framework](https://tools.ietf.org/html/draft-ietf-oauth-v2-1-01)
 - [The OAuth 2.0 Authorization Framework](https://tools.ietf.org/html/rfc6749)
 - [Proof Key for Code Exchange (PKCE)](https://tools.ietf.org/html/rfc7636)
 - [Bearer Token Usage](https://tools.ietf.org/html/rfc6750)
