@@ -20,6 +20,7 @@
 * https://tools.ietf.org/html/rfc8705[OAuth 2.0 Mutual-TLS Client Authentication and Certificate-Bound Access Tokens]
 * https://tools.ietf.org/html/rfc7800[Proof-of-Possession Key Semantics for JSON Web Tokens (JWTs)]
 * https://tools.ietf.org/html/rfc8707[Resource Indicators for OAuth 2.0]
+* https://datatracker.ietf.org/doc/html/draft-ietf-oauth-browser-based-apps-08[OAuth 2.0 for Browser-Based Apps]
 * https://tools.ietf.org/html/rfc8252[OAuth 2.0 for Native Apps]
 * https://oauth.net/2/[OAuth 2.0 .net]
 
