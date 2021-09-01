@@ -1,15 +1,15 @@
 = Completed Features
 
-* The OAuth 2.0 Authorization Framework (https://tools.ietf.org/html/rfc6749[RFC 6749])
+* The OAuth 2.1 Authorization Framework (https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-01[Draft])
 ** Authorization Grant
-*** https://tools.ietf.org/html/rfc6749#section-4.1[Authorization Code]
-*** https://tools.ietf.org/html/rfc6749#section-4.4[Client Credentials]
-*** https://tools.ietf.org/html/rfc6749#section-6[Refresh Token]
-** https://tools.ietf.org/html/rfc6749#section-2.3[Client Authentication]
+*** https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-01#section-4.1[Authorization Code]
+*** https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-01#section-4.2[Client Credentials]
+*** https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-01#section-6[Refresh Token]
+** https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-01#section-2.3[Client Authentication]
 *** HTTP Basic
 *** HTTP POST
 ** User Consent
-*** https://tools.ietf.org/html/rfc6749#section-4.1[Authorization Code Grant]
+*** https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-01#section-4.1[Authorization Code Grant]
 * Proof Key for Code Exchange by OAuth Public Clients (PKCE) (https://tools.ietf.org/html/rfc7636[RFC 7636])
 * OAuth 2.0 Token Revocation (https://tools.ietf.org/html/rfc7009[RFC 7009])
 * OAuth 2.0 Token Introspection (https://tools.ietf.org/html/rfc7662[RFC 7662])
