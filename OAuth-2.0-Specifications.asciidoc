@@ -35,6 +35,7 @@
 = Security Best Practices
 
 * https://datatracker.ietf.org/doc/html/draft-ietf-oauth-security-topics-18[OAuth 2.0 Security Best Current Practice]
+* https://datatracker.ietf.org/doc/html/rfc6819[OAuth 2.0 Threat Model and Security Considerations]
 * https://datatracker.ietf.org/doc/html/rfc8725[JSON Web Token Best Current Practices]
 * https://datatracker.ietf.org/doc/html/draft-ietf-oauth-browser-based-apps-08[OAuth 2.0 for Browser-Based Apps]
 * https://datatracker.ietf.org/doc/html/draft-bertocci-oauth2-tmi-bff-01[Token Mediating and Session Information Backend For Frontend]
