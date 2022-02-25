@@ -8,6 +8,9 @@
 ** https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-01#section-2.3[Client Authentication]
 *** HTTP Basic
 *** HTTP POST
+*** JSON Web Token (JWT) Profile for OAuth 2.0 Client Authentication (https://tools.ietf.org/html/rfc7523[RFC 7523])
+**** `private_key_jwt`
+**** `client_secret_jwt`
 ** User Consent
 *** https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-01#section-4.1[Authorization Code Grant]
 * Proof Key for Code Exchange by OAuth Public Clients (PKCE) (https://tools.ietf.org/html/rfc7636[RFC 7636])
@@ -25,9 +28,3 @@
 * OpenID Connect Dynamic Client Registration 1.0 (https://openid.net/specs/openid-connect-registration-1_0.html[spec])
 ** https://openid.net/specs/openid-connect-registration-1_0.html#ClientRegistration[Client Registration Endpoint]
 ** https://openid.net/specs/openid-connect-registration-1_0.html#ClientConfigurationEndpoint[Client Configuration Endpoint]
-
-= Upcoming Features
-
-* JSON Web Token (JWT) Profile for OAuth 2.0 Client Authentication and Authorization Grants (https://tools.ietf.org/html/rfc7523[RFC 7523])
-* OAuth 2.0 Mutual-TLS Client Authentication and Certificate-Bound Access Tokens (https://tools.ietf.org/html/rfc8705[RFC 8705])
-* OAuth 2.0 Token Exchange (https://tools.ietf.org/html/rfc8693[RFC 8693])
