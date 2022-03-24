@@ -5,15 +5,15 @@
 *** https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-01#section-4.1[Authorization Code]
 *** https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-01#section-4.2[Client Credentials]
 *** https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-01#section-6[Refresh Token]
+** Access Token Format
+*** Self-contained (JWT)
+*** Reference (Opaque)
 ** https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-01#section-2.3[Client Authentication]
 *** HTTP Basic
 *** HTTP POST
 *** JSON Web Token (JWT) Profile for OAuth 2.0 Client Authentication (https://tools.ietf.org/html/rfc7523[RFC 7523])
 **** `private_key_jwt`
 **** `client_secret_jwt`
-** Access Token Format
-*** Self-contained (JWT)
-*** Reference (Opaque)
 ** User Consent
 *** https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-01#section-4.1[Authorization Code Grant]
 * Proof Key for Code Exchange by OAuth Public Clients (PKCE) (https://tools.ietf.org/html/rfc7636[RFC 7636])
