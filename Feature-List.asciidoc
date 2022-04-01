@@ -4,11 +4,11 @@
 ** Authorization Grant
 *** https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-05#section-4.1[Authorization Code]
 *** https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-05#section-4.2[Client Credentials]
-*** https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-05#section-6[Refresh Token]
+*** https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-05#section-4.3[Refresh Token]
 ** Access Token Format
 *** Self-contained (JWT)
 *** Reference (Opaque)
-** https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-05#section-2.3[Client Authentication]
+** https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-05#section-2.4[Client Authentication]
 *** HTTP Basic
 *** HTTP POST
 *** JSON Web Token (JWT) Profile for OAuth 2.0 Client Authentication (https://tools.ietf.org/html/rfc7523[RFC 7523])
