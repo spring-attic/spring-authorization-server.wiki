@@ -12,7 +12,7 @@ Before you start the upgrade, make sure to upgrade to the latest available 1.0.x
 
 The new `Set<String> postLogoutRedirectUris` attribute was added to `RegisteredClient` to support the implementation of https://openid.net/specs/openid-connect-rpinitiated-1_0.html[OpenID Connect RP-Initiated Logout 1.0], which was merged via https://github.com/spring-projects/spring-authorization-server/pull/1068[gh-1068].
 
-In addition to the `postLogoutRedirectUris` attribute, the `post_logout_redirect_uris` column was added to the `oauth2-registered-client` table definition in ``oauth2-registered-client-schema.sql``.
+In addition to the `postLogoutRedirectUris` attribute, the `post_logout_redirect_uris` column was added to the `oauth2_registered_client` table definition in ``oauth2-registered-client-schema.sql``.
 
 [source,sql]
 -----------------
