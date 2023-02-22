@@ -1,0 +1,15 @@
+==== Pages
+
+https://github.com/spring-projects/spring-authorization-server/wiki[Home]
+
+==== Migration Guides
+
+https://github.com/spring-projects/spring-authorization-server/wiki/Spring-Authorization-Server-1.1-Migration-Guide[v1.0 → v1.1]
+
+==== Specifications
+
+https://github.com/spring-projects/spring-authorization-server/wiki/OAuth2-and-OIDC-Specifications#oauth2[OAuth 2]
+
+https://github.com/spring-projects/spring-authorization-server/wiki/OAuth2-and-OIDC-Specifications#openid-connect-10[OpenID Connect 1.0]
+
+https://github.com/spring-projects/spring-authorization-server/wiki/OAuth2-and-OIDC-Specifications#security-best-practices[OAuth 2 Security Best Practices]
