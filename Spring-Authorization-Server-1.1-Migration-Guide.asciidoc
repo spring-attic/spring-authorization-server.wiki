@@ -34,7 +34,7 @@ CREATE TABLE oauth2_registered_client (
 );
 -----------------
 
-`JdbcRegisteredClientRepository` was also updated to support the new `post_logout_redirect_uris` column.
+`JdbcRegisteredClientRepository` has been updated to support the new `post_logout_redirect_uris` column.
 
 [IMPORTANT]
 If your application is currently using `JdbcRegisteredClientRepository` then you need to ensure the `post_logout_redirect_uris` column is added to the existing `oauth2_registered_client` table.
