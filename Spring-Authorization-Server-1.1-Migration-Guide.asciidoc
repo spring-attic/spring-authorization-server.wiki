@@ -46,3 +46,90 @@ The following script *MUST* be applied to an *existing* `oauth2_registered_clien
 ALTER TABLE oauth2_registered_client
 ADD post_logout_redirect_uris varchar(1000) DEFAULT NULL
 -----------------
+
+==== OAuth2Authorization Enhancements
+
+Two additional `OAuth2Token` types were added (`OAuth2UserCode` and `OAuth2DeviceCode`) to support the implementation of https://tools.ietf.org/html/rfc8628[OAuth 2.0 Device Authorization Grant], which was merged via https://github.com/spring-projects/spring-authorization-server/pull/1106[gh-1106].
+
+In addition to the new token types, the following columns were added to the `oauth2_authorization` table definition in ``oauth2-authorization-schema.sql``:
+
+* `user_code_value`
+* `user_code_issued_at`
+* `user_code_expires_at`
+* `user_code_metadata`
+* `device_code_value`
+* `device_code_issued_at`
+* `device_code_expires_at`
+* `device_code_metadata`
+
+[source,sql]
+-----------------
+/*
+IMPORTANT:
+    If using PostgreSQL, update ALL columns defined with 'blob' to 'text',
+    as PostgreSQL does not support the 'blob' data type.
+*/
+CREATE TABLE oauth2_authorization (
+    id varchar(100) NOT NULL,
+    registered_client_id varchar(100) NOT NULL,
+    principal_name varchar(200) NOT NULL,
+    authorization_grant_type varchar(100) NOT NULL,
+    authorized_scopes varchar(1000) DEFAULT NULL,
+    attributes blob DEFAULT NULL,
+    state varchar(500) DEFAULT NULL,
+    authorization_code_value blob DEFAULT NULL,
+    authorization_code_issued_at timestamp DEFAULT NULL,
+    authorization_code_expires_at timestamp DEFAULT NULL,
+    authorization_code_metadata blob DEFAULT NULL,
+    access_token_value blob DEFAULT NULL,
+    access_token_issued_at timestamp DEFAULT NULL,
+    access_token_expires_at timestamp DEFAULT NULL,
+    access_token_metadata blob DEFAULT NULL,
+    access_token_type varchar(100) DEFAULT NULL,
+    access_token_scopes varchar(1000) DEFAULT NULL,
+    oidc_id_token_value blob DEFAULT NULL,
+    oidc_id_token_issued_at timestamp DEFAULT NULL,
+    oidc_id_token_expires_at timestamp DEFAULT NULL,
+    oidc_id_token_metadata blob DEFAULT NULL,
+    refresh_token_value blob DEFAULT NULL,
+    refresh_token_issued_at timestamp DEFAULT NULL,
+    refresh_token_expires_at timestamp DEFAULT NULL,
+    refresh_token_metadata blob DEFAULT NULL,
+    user_code_value blob DEFAULT NULL,
+    user_code_issued_at timestamp DEFAULT NULL,
+    user_code_expires_at timestamp DEFAULT NULL,
+    user_code_metadata blob DEFAULT NULL,
+    device_code_value blob DEFAULT NULL,
+    device_code_issued_at timestamp DEFAULT NULL,
+    device_code_expires_at timestamp DEFAULT NULL,
+    device_code_metadata blob DEFAULT NULL,
+    PRIMARY KEY (id)
+);
+-----------------
+
+`JdbcOAuth2AuthorizationService` has been updated to support the new columns.
+
+[IMPORTANT]
+If your application is currently using `JdbcOAuth2AuthorizationService` then you need to ensure the new columns are added to the existing `oauth2_authorization` table.
+
+The following script *MUST* be applied to an *existing* `oauth2_authorization` table to add the new columns:
+
+[source,sql]
+-----------------
+ALTER TABLE oauth2_authorization
+    ADD user_code_value blob DEFAULT NULL;
+ALTER TABLE oauth2_authorization
+    ADD user_code_issued_at timestamp DEFAULT NULL;
+ALTER TABLE oauth2_authorization
+    ADD user_code_expires_at timestamp DEFAULT NULL;
+ALTER TABLE oauth2_authorization
+    ADD user_code_metadata blob DEFAULT NULL;
+ALTER TABLE oauth2_authorization
+    ADD device_code_value blob DEFAULT NULL;
+ALTER TABLE oauth2_authorization
+    ADD device_code_issued_at timestamp DEFAULT NULL;
+ALTER TABLE oauth2_authorization
+    ADD device_code_expires_at timestamp DEFAULT NULL;
+ALTER TABLE oauth2_authorization
+    ADD device_code_metadata blob DEFAULT NULL;
+-----------------
